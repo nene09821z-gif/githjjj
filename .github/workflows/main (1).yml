@@ -18,7 +18,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0   # cần lịch sử git để biết zip nào commit mới nhất
+          fetch-depth: 0
+        # cần lịch sử git để biết zip nào commit mới nhất
 
       - name: Find latest zip and extract
         id: src
