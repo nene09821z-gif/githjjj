@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Giai nen ChessEat.zip
+      - name: Giai nen ChessEat(1).zip
         run: |
           if [ -f ChessEat.zip ]; then rm -rf ChessEat; unzip -q ChessEat.zip; fi
           test -f ChessEat/settings.gradle.kts || { echo "::error::Khong thay ChessEat.zip o thu muc goc repo"; exit 1; }
